@@ -505,3 +505,10 @@ MIT License - see LICENSE file for details.
 ---
 
 Built with care for the Bitcoin development community by [Mrigesh Thakur](https://github.com/Legend101Zz).
+
+## Development log
+
+### 2026-02-12
+- Split the descriptor reader so the ordering holds across runs.
+- Correct the signer adapter so a truncated input is rejected rather than silently accepted.
+- Rewrite the bitcoinjs bridge so the ordering holds across runs.
