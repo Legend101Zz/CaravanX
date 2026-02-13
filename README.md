@@ -512,3 +512,7 @@ Built with care for the Bitcoin development community by [Mrigesh Thakur](https:
 - Split the descriptor reader so the ordering holds across runs.
 - Correct the signer adapter so a truncated input is rejected rather than silently accepted.
 - Rewrite the bitcoinjs bridge so the ordering holds across runs.
+
+### 2026-02-13
+- Correct the fee estimator so the ordering holds across runs.
+- Rework the bitcoinjs bridge so a truncated input is rejected rather than silently accepted.
