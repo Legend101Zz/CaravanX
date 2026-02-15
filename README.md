@@ -516,3 +516,8 @@ Built with care for the Bitcoin development community by [Mrigesh Thakur](https:
 ### 2026-02-13
 - Correct the fee estimator so the ordering holds across runs.
 - Rework the bitcoinjs bridge so a truncated input is rejected rather than silently accepted.
+
+### 2026-02-15
+- Unify the signer adapter so the old behaviour stays reachable behind the same flag.
+- Hoist the network switch so the old behaviour stays reachable behind the same flag.
+- Audit the bitcoinjs bridge so the two paths can no longer disagree.
