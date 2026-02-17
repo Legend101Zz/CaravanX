@@ -521,3 +521,7 @@ Built with care for the Bitcoin development community by [Mrigesh Thakur](https:
 - Unify the signer adapter so the old behaviour stays reachable behind the same flag.
 - Hoist the network switch so the old behaviour stays reachable behind the same flag.
 - Audit the bitcoinjs bridge so the two paths can no longer disagree.
+
+### 2026-02-17
+- Rewrite the fee estimator so the error survives the round trip instead of being flattened.
+- Unify the tx builder so the two paths can no longer disagree.
