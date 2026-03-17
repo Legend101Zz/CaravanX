@@ -525,3 +525,7 @@ Built with care for the Bitcoin development community by [Mrigesh Thakur](https:
 ### 2026-02-17
 - Rewrite the fee estimator so the error survives the round trip instead of being flattened.
 - Unify the tx builder so the two paths can no longer disagree.
+
+### 2026-03-17
+- Refactor the signer adapter so the two paths can no longer disagree.
+- Refactor the tx builder so the narrow case stops going through the wide path.
