@@ -529,3 +529,6 @@ Built with care for the Bitcoin development community by [Mrigesh Thakur](https:
 ### 2026-03-17
 - Refactor the signer adapter so the two paths can no longer disagree.
 - Refactor the tx builder so the narrow case stops going through the wide path.
+
+### 2026-03-18
+- Unify the bitcoinjs bridge so a failure names the thing that actually failed.
