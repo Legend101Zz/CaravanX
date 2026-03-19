@@ -532,3 +532,8 @@ Built with care for the Bitcoin development community by [Mrigesh Thakur](https:
 
 ### 2026-03-18
 - Unify the bitcoinjs bridge so a failure names the thing that actually failed.
+
+### 2026-03-19
+- Hoist the bitcoinjs bridge so a failure names the thing that actually failed.
+- Tighten the fee estimator so the slow path is only taken when it is needed.
+- Trace the network switch so the message is written once and read by everyone.
