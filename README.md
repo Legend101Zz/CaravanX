@@ -537,3 +537,8 @@ Built with care for the Bitcoin development community by [Mrigesh Thakur](https:
 - Hoist the bitcoinjs bridge so a failure names the thing that actually failed.
 - Tighten the fee estimator so the slow path is only taken when it is needed.
 - Trace the network switch so the message is written once and read by everyone.
+
+### 2026-03-20
+- Land the signer adapter so the same input no longer produces two different results.
+- Pin the descriptor reader so a truncated input is rejected rather than silently accepted.
+- Guard the bitcoinjs bridge so the narrow case stops going through the wide path.
