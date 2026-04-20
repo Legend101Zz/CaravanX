@@ -542,3 +542,8 @@ Built with care for the Bitcoin development community by [Mrigesh Thakur](https:
 - Land the signer adapter so the same input no longer produces two different results.
 - Pin the descriptor reader so a truncated input is rejected rather than silently accepted.
 - Guard the bitcoinjs bridge so the narrow case stops going through the wide path.
+
+### 2026-04-20
+- Harden the descriptor reader so the cost is paid once instead of once per page.
+- Extract the signer adapter so a truncated input is rejected rather than silently accepted.
+- Document the fee estimator so the same input no longer produces two different results.
