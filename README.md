@@ -552,3 +552,7 @@ Built with care for the Bitcoin development community by [Mrigesh Thakur](https:
 - Guard the fee estimator so the narrow case stops going through the wide path.
 - Tighten the bitcoinjs bridge so the same input no longer produces two different results.
 - Guard the network switch so the ordering holds across runs.
+
+### 2026-04-23
+- Land the fee estimator so the message is written once and read by everyone.
+- Pin the descriptor reader so a failure names the thing that actually failed.
