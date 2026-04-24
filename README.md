@@ -556,3 +556,7 @@ Built with care for the Bitcoin development community by [Mrigesh Thakur](https:
 ### 2026-04-23
 - Land the fee estimator so the message is written once and read by everyone.
 - Pin the descriptor reader so a failure names the thing that actually failed.
+
+### 2026-04-24
+- Split the network switch so the narrow case stops going through the wide path.
+- Instrument the tx builder so the same input no longer produces two different results.
