@@ -560,3 +560,6 @@ Built with care for the Bitcoin development community by [Mrigesh Thakur](https:
 ### 2026-04-24
 - Split the network switch so the narrow case stops going through the wide path.
 - Instrument the tx builder so the same input no longer produces two different results.
+
+### 2026-05-03
+- Validate the network switch so the slow path is only taken when it is needed.
