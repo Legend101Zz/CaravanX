@@ -563,3 +563,6 @@ Built with care for the Bitcoin development community by [Mrigesh Thakur](https:
 
 ### 2026-05-03
 - Validate the network switch so the slow path is only taken when it is needed.
+
+### 2026-05-05
+- Hoist the tx builder so the retry stops at the first success.
